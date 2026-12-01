@@ -1,0 +1,212 @@
+export const HERO_BANNER_GIF =
+  "https://i.pinimg.com/originals/7b/af/ea/7bafea61da752be219c5ac5e5b71faa0.gif";
+
+export const productsData = [
+  {
+    _id: "nf-01",
+    name: "My Melody Strawberry Cream Puff Box",
+    character: "My Melody",
+    price: 480,
+    category: "Pastries & Cakes",
+    readyToShip: true,
+    bestsellerRank: 1,
+    image:
+      "https://i.pinimg.com/1200x/79/0b/a1/790ba1dea6b4a66c0737ebc90d8f292b.jpg",
+    colors: ["#F9A8D4", "#FFF8EB", "#F47C7C"],
+    variants: ["Box of 4", "Box of 6 (Gift Ribbon)", "Party Box of 12"],
+    weight: "320g",
+    shelfLife: "3 days chilled",
+    description:
+      "Flaky golden choux pastry puffs piped generously with fresh Baguio strawberry diplomat cream and topped with a white chocolate My Melody ribbon.",
+    ingredients: [
+      "Japanese Cake Flour",
+      "Fresh Strawberry Puree",
+      "Madagascar Vanilla Bean",
+      "Cultured French Butter",
+    ],
+  },
+  {
+    _id: "nf-02",
+    name: "Cinnamoroll Cloud Milk Roll Cake",
+    character: "Cinnamoroll",
+    price: 550,
+    category: "Pastries & Cakes",
+    readyToShip: true,
+    bestsellerRank: 2,
+    image:
+      "https://i.pinimg.com/1200x/1e/20/38/1e203844e8d02e3f117b6f46dade350d.jpg",
+    colors: ["#BAE6FD", "#FFFFFF", "#FDE678"],
+    variants: ["Whole Roll (6 Slices)", "Mini Cloud Loaf"],
+    weight: "450g",
+    shelfLife: "4 days refrigerated",
+    description:
+      "Feather-light Hokkaido milk sponge rolled around whipped mascarpone cloud cream with fluffy marshmallow ears and a dusting of snow sugar.",
+    ingredients: [
+      "Hokkaido Milk",
+      "Mascarpone Cream",
+      "Free-Range Eggs",
+      "Vanilla Bean Paste",
+    ],
+  },
+  {
+    _id: "nf-03",
+    name: "Pompompurin Caramel Custard Tart",
+    character: "Pompompurin",
+    price: 390,
+    category: "Cookies & Tarts",
+    readyToShip: true,
+    bestsellerRank: 3,
+    image:
+      "https://i.pinimg.com/1200x/89/36/a8/8936a80cd68bb3e18956ac22da4815cb.jpg",
+    colors: ["#FDE678", "#78350F", "#FBBF24"],
+    variants: ["Set of 3 Tarts", "Set of 6 Tarts"],
+    weight: "290g",
+    shelfLife: "5 days refrigerated",
+    description:
+      "Crisp vanilla sablé tartlet filled with silky baked crème caramel pudding and crowned with a dark chocolate beret.",
+    ingredients: [
+      "Caramelized Cane Sugar",
+      "Egg Yolks",
+      "Dark Belgian Couverture",
+      "Almond Meal",
+    ],
+  },
+  {
+    _id: "nf-04",
+    name: "Hello Kitty Classic Apple Pie Tin",
+    character: "Hello Kitty",
+    price: 680,
+    category: "Cookies & Tarts",
+    readyToShip: true,
+    bestsellerRank: 4,
+    image:
+      "https://i.pinimg.com/736x/44/3f/77/443f775a4d49be4e3350d065092f39f0.jpg",
+    colors: ["#EF4444", "#FDE678", "#FFFFFF"],
+    variants: ["Collector Keepsake Tin", "Refill Pack"],
+    weight: "500g",
+    shelfLife: "14 days at room temperature",
+    description:
+      "Reusable embossed bakery tin packed with buttery cinnamon-spiced apple hand pies and sugar-glazed bow shortbread cookies.",
+    ingredients: [
+      "Fuji Apples",
+      "Ceylon Cinnamon",
+      "Salted Butter",
+      "Brown Muscovado Sugar",
+    ],
+  },
+  {
+    _id: "nf-05",
+    name: "Kuromi Black Sesame & Berry Macarons",
+    character: "Kuromi",
+    price: 460,
+    category: "Cookies & Tarts",
+    readyToShip: true,
+    bestsellerRank: 5,
+    image:
+      "https://i.pinimg.com/736x/3a/35/5d/3a355da986f7c2c3db9977a8304a019b.jpg",
+    colors: ["#3B2314", "#D8B4FE", "#F472B6"],
+    variants: ["6-Piece Box", "12-Piece Deluxe Box"],
+    weight: "240g",
+    shelfLife: "7 days chilled",
+    description:
+      "Chewy French almond macarons alternating between roasted black sesame ganache and tangy raspberry buttercream.",
+    ingredients: [
+      "California Almond Flour",
+      "Roasted Black Sesame",
+      "Raspberry Compote",
+      "White Chocolate",
+    ],
+  },
+  {
+    _id: "nf-06",
+    name: "Keroppi Matcha Party Bento Cake",
+    character: "Keroppi",
+    price: 620,
+    category: "Pastries & Cakes",
+    readyToShip: false,
+    bestsellerRank: 6,
+    image:
+      "https://i.pinimg.com/1200x/e1/65/8c/e1658cf1fe77de956e9d053dc3b1bd9d.jpg",
+    colors: ["#A4C986", "#FBCFE8", "#FEF08A"],
+    variants: ["Matcha Strawberry", "Chocolate Truffle", "Ube Cream"],
+    weight: "420g",
+    shelfLife: "3 days refrigerated",
+    description:
+      "4-inch Korean-style lunchbox cake hand-piped with pastel Swiss meringue buttercream and Keroppi party decorations, complete with wooden fork and candle.",
+    ingredients: [
+      "Swiss Meringue Buttercream",
+      "Uji Matcha Sponge",
+      "Fresh Berry Filling",
+      "Edible Sugar Confetti",
+    ],
+  },
+  {
+    _id: "nf-07",
+    name: "Pochacco Matcha Red Bean Taiyaki Set",
+    character: "Pochacco",
+    price: 340,
+    category: "Pastries & Cakes",
+    readyToShip: true,
+    bestsellerRank: 7,
+    image:
+      "https://i.pinimg.com/1200x/cb/49/69/cb4969ef6c1afe262f165e0aef72944f.jpg",
+    colors: ["#86EFAC", "#3B2314", "#FFF8EB"],
+    variants: ["4 Pieces", "8 Pieces"],
+    weight: "360g",
+    shelfLife: "4 days",
+    description:
+      "Warm-style waffle cakes stamped with Pochacco's face, filled with ceremonial Uji matcha custard and sweet Hokkaido azuki bean paste.",
+    ingredients: [
+      "Uji Matcha Powder",
+      "Azuki Red Beans",
+      "Honey Waffle Batter",
+      "Sweet Cream",
+    ],
+  },
+  {
+    _id: "nf-08",
+    name: "Little Twin Stars Cotton Candy Donut Box",
+    character: "Little Twin Stars",
+    price: 420,
+    category: "Drinks & Treats",
+    readyToShip: true,
+    bestsellerRank: 8,
+    image:
+      "https://i.pinimg.com/736x/6d/4f/d3/6d4fd368c1cdb2d65a255835c3f91997.jpg",
+    colors: ["#F9A8D4", "#93C5FD", "#FDE678"],
+    variants: ["Box of 4 Donuts", "Box of 6 Donuts"],
+    weight: "380g",
+    shelfLife: "2 days",
+    description:
+      "Brioche ring donuts dipped in pastel strawberry and blueberry milk glazes, finished with star-shaped sprinkles and sugar pearls.",
+    ingredients: [
+      "Brioche Dough",
+      "Strawberry Glaze",
+      "Blueberry Milk Icing",
+      "Star Confetti Sprinkles",
+    ],
+  },
+  {
+    _id: "nf-09",
+    name: "Nessy & France Signature Bakery Gift Hamper",
+    character: "All Characters",
+    price: 1290,
+    category: "Gift Boxes",
+    readyToShip: false,
+    bestsellerRank: 9,
+    image:
+      "https://i.pinimg.com/1200x/6d/03/6d/6d036d0a44c498914f0a9d6935d82f75.jpg",
+    colors: ["#FDE678", "#F9A8D4", "#3B2314"],
+    variants: ["Standard Hamper", "Deluxe With Plush Keychain"],
+    weight: "1.1kg",
+    shelfLife: "10 days",
+    description:
+      "Our flagship Sanrio Bakery collaboration box curated by Nessy & France—includes assorted character cookies, strawberry madeleines, drip coffee bags, and a keepsake postcard.",
+    ingredients: [
+      "Assorted Butter Cookies",
+      "Strawberry Madeleines",
+      "Artisanal Drip Coffee",
+      "Belgian Chocolate",
+    ],
+  },
+];
