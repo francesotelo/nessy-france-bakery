@@ -1,10 +1,13 @@
 import dotenv from "dotenv";
 import app from "./src/app.js";
+import connectDB from "./src/config/db.js";
 
 dotenv.config();
 
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-  console.log(`Nessy & France server running on http://localhost:${PORT}`);
+connectDB().then(() => {
+  app.listen(PORT, () => {
+    console.log(`Nessy & France server running on http://localhost:${PORT}`);
+  });
 });

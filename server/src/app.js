@@ -17,7 +17,7 @@ app.get("/api/health", (req, res) => {
   res.status(200).json({
     success: true,
     service: "Nessy & France Bakery API",
-    database: "none (in-memory)",
+    database: "MongoDB (Mongoose)",
   });
 });
 
